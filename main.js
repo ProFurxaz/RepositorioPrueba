@@ -1,7 +1,5 @@
-const a ="1"
+const a ="bienvenido a git"
 
-const b ="2"
-
-const c ="3"
+const b ="nmms no me hace caso esta madre"
 
 consola.log(a)
