@@ -1,5 +1,5 @@
 const a ="bienvenido a git"
 
-const b ="a mi nunca me sale nada"
+const b ="si se pudo"
 
 consola.log(a)
